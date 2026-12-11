@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 .venv/
+
+# full-size presentation files live in the v1.0 release (over GitHub 100 MB limit)
+presentation/Project09_presentation.mp4
+presentation/Project09_presentation.pptx
+presentation/~$*

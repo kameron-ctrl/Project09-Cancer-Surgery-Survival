@@ -78,6 +78,13 @@ Class-weighted SGD logistic model in a scikit-learn pipeline (median imputation,
   threshold inside each outer fold. This would give an honest estimate with a tighter interval, and it could be compared
   against gradient boosting with a log-transformed `positive_nodes`.
 
+## Presentation
+
+- **Recording (in this repo, 720p):** [presentation/Project09_presentation_small.mp4](presentation/Project09_presentation_small.mp4)
+- **Full-quality recording and slides:** download `Project09_presentation.mp4` and `Project09_presentation.pptx` from the
+  [v1.0 release](https://github.com/kameron-ctrl/Project09-Cancer-Surgery-Survival/releases/tag/v1.0).
+  They're attached to a release because each one is over GitHub's 100 MB file limit.
+
 ## How to reproduce
 
 Open `Project_09_cancer_surgery_survival.ipynb` on NRP JupyterHub and run all cells (Kernel → Restart & Run All).
