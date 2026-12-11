@@ -1,0 +1,2 @@
+project,model,alpha,cv_balanced_accuracy_mean,cv_balanced_accuracy_std,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc
+09,Class-weighted SGD logistic model,0.01,0.6891951186068834,0.04287036175465277,0.7012987012987013,0.5548245614035088,0.5564738292011019,0.6206140350877193
