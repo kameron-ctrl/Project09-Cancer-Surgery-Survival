@@ -44,7 +44,7 @@ Class-weighted SGD logistic model in a scikit-learn pipeline (median imputation,
 |                           | Balanced acc. | Minority recall | ROC AUC |
 | ------------------------- | ------------- | --------------- | ------- |
 | `class_weight='balanced'` | 0.689         | 0.538           | 0.722   |
-| `class_weight=None`       | 0.580         | 0.195           | 0.699   |
+| `class_weight=None`       | 0.580         | 0.195           | 0.694   |
 
 ## Key figures
 
@@ -65,7 +65,7 @@ Class-weighted SGD logistic model in a scikit-learn pipeline (median imputation,
    model only ties naive Bayes (0.589 vs 0.590). Tuning `alpha` to 0.01 raises CV balanced accuracy to 0.689 ± 0.043.
    Too much regularization (`alpha = 10`) collapses it to 0.505, which is no better than guessing.
 3. **Class weighting and the decision threshold control minority recall, not ranking quality (fig10, fig11).**
-   Weighting raises CV minority recall from 0.195 to 0.538 while AUC barely moves (0.699 → 0.722). On the test set,
+   Weighting raises CV minority recall from 0.195 to 0.538 while AUC barely moves (0.694 → 0.722). On the test set,
    lowering the threshold from 0.5 to 0.40 doubles recall of the "died" class (0.25 → 0.50).
 
 ## Limitations and next steps
